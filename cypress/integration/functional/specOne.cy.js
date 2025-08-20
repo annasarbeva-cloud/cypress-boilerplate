@@ -1,0 +1,17 @@
+describe('specOne', () => {
+  it('1. Does display products currency symbol as $ in the Pricing page', () => {
+    cy.visit('https://mind-wend-913065.framer.app/')
+    cy.get('.framer-1g3amks-container')
+    .should('be.visible')
+    .click()
+    cy.get('.framer-56v206-container')
+    .should('be.visible')
+    .should('contain.text', '$')
+    cy.get('.framer-zfu15m-container')
+    .should('be.visible')
+    .should('contain.text', '$')
+    cy.get('.framer-1pr750r-container')
+    .should('be.visible')
+    .should('contain.text', '$')
+  })
+})
