@@ -1,0 +1,149 @@
+1.Title: Incorrect autofilled data in the Sign up window
+Environment: Google Chrome
+Version:139.0.7258.128
+Operating System: Windows 10 
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Click the Sign Up button displayed in the Home Page.
+- In the displayed Sign Up window, double-click in the e-mail field.
+- Autofill the suggested data.
+- Observe the result.
+Actual Result: The suggested e-mail is autofilled both in the password and the e-mail fields.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/Pxq32eW33CYNIyFiQI5q95ozv-dVnhleLhTtwGPqLXDB
+Expected Result: The e-mail suggestion should be inserted only in the e-mail field
+
+2.Title: Incorrect error message appears when trying to sign up
+Environment: Google Chrome
+Version:139.0.7258.128
+Operating System: Windows 10 
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Click the Sign Up button displayed in the Home Page.
+- In the displayed Sign Up window, enter a valid e-mail address.
+- Enter a valid password in the password field below.
+- Click the Sign Up button.
+- Observe the result.
+Actual Result: An error message for invalid data appears, which should be shown if there is invalid input in the address field.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/7VPlGks0-ba-36f-E3iPNdHA14whAxMaUHlIiOhljI6F
+Expected Result: The error message should only be shown if there is incorrect e-mail input data.
+
+3.Title: The Sign up field is unusable on mobile
+Environment: Google Chrome
+Version: 137.0.7151.107
+Operating System: iOS 16.2
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Click the Sign Up button displayed in the Home Page.
+- Try to click either in the e-mail or the password fields.
+- Observe the result.
+Actual Result: The fields cannot be entered.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/aonByl5eBtIp8aiyPq-DFEbFFw-dDmyGnI7ZwlQLzY5Z
+Expected Result: The e-mail and the password fields should be usable.
+
+4.Title: Partially displayed navigation menu when the Components page is displayed
+Environment: Google Chrome
+Version: 137.0.7151.107
+Operating System: iOS 16.2
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Click on the navigation site menu.
+- Choose the Components page.
+- While the Components page is displayed, open the Navigation menu once again.
+- Observe the result.
+Actual Result: The navigation site menu is partially displayed and cannot be closed.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/fqO6nUWPOTDC4vNJdzxpu-YPfDTW5ORhpFLnyvRAwxEz
+Expected Result: The navigation site menu should be fully displayed and easily open & closed.
+
+5.Title: Wrong redirection of a same link in the Many types of components to customize section
+Environment: Google Chrome
+Version: 137.0.7151.107
+Operating System: iOS 16.2
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- While on the Home page, Scroll to the Many types of components to customize section.
+- Click on one of the Visit buttons in order to be redirected through the site.
+- Once redirected to a certain page, go back to the Home page.
+- Click on the same Visit button again.
+- Observe the result.
+Actual Result: The user is redirected to different site page or not relocated at all, after clicking on the same Visit button.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/YGMnw1FUR7Bm2OyWlnOBQJhI4-NBoncgm1yDok21zHc7
+Expected Result: After clicking on a Visit button and if it is working, the user should be redirected to the same site page or site location.
+
+6.Title: The 3D view on the Home page is not working
+Environment: Google Chrome
+Version:139.0.7258.128
+Operating System: Windows 10 
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Hover over in the center of the Home page.
+- Click on the newly displayed Click to view in 3D button.
+- Observe the result.
+Actual Result: The background becomes black and no 3D animation or visualization is displayed.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/7RmDoEeMrmxS7tWLqKZHCS91muf9s8M3dCp6Bu3imMvZ
+Expected Result: There should be a change in the background that includes 3D visualization.
+
+7.Title: Get the App button doesn't work in the Components section.
+Environment: Google Chrome
+Version:139.0.7258.128
+Operating System: Windows 10 
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Click on the Components button.
+- In the newly displayed Components page, click the Get the App button.
+- Observe the result.
+Actual Result: The button isn't working.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/DoDV5-alT8M107K4XB9ijoGYuxdZwx--QmE-dFsqkKl9
+Expected Result: A Sign up window should be displayed.
+
+8.Title: Inconsistent behavior in the visualization of the same buttons in different site pages
+Environment: Google Chrome
+Version:139.0.7258.128
+Operating System: Windows 10 
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Hover over on Updated for iOS16 and Watch Video buttons, displayed in the home page.
+- Go to the Components page.
+- Hover over on Updated for iOS16 and Watch Video buttons, displayed in the Components page.
+- Observe the result.
+Actual Result: The buttons doesn't change their appearance when being hovered in the Components page.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/wyaVcHaAp29mfCQOdRQXfzSJRC-FKywTJWQXZ-puC0vh
+Expected Result:There should be consistency in the appearance of the same elements when interacting with them.
+
+9.Title: Broken external link connection
+Environment: Google Chrome
+Version:139.0.7258.128
+Operating System: Windows 10
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Go to the Components page.
+- Click the element in the bottom right corner.
+- Observe the result.
+Actual Result: An error refused external connection is displayed.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/rAZ1MyGGNnuO5JwZ6FiZQPDsXpGwiEdkmfdRBVfgbLTt
+Expected Result: An error should not be displayed and the external link should be either removed or fixed.
+
+10.Title: Some components in the Navigation menu are not working
+Environment: Google Chrome
+Version: 137.0.7151.107
+Operating System: iOS 16.2
+Steps to Reproduce:
+- Open the link https://mind-wend-913065.framer.app/
+- Click on the Navigation site menu.
+- Try to click on the Support or Community buttons.
+- Observe the result.
+Actual Result: The Support and Community buttons are not working.
+https://app.birdeatsbug.com/workspaces/521c31b2-5307-49a6-b733-d4de18ae2670/collections/4ebd0017-481c-476c-80dc-4aee58114ebe/sessions/b41i--5160y5Yt3oV-hHT-dKt9P3ezXwlFbrAvk25Qpo
+Expected Result:The Support and Community buttons should be working or be disabled/removed.
+
+
+ 
+
+
+
+
+
+
+
+
+
+

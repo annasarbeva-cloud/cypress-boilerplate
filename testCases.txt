@@ -1,0 +1,63 @@
+9. Does contain 4 feedbacks from students in the 'Pricing' page
+Given the Framer site is loaded 
+When I click on 'Pricing' button
+And I see the Pricing page
+And I scroll to the 'How students learned from our courses' section
+Then I see 4 feedbacks from students displayed
+
+10. Does display 'Learn More' button's color as 'rgba (0,0,0, 0)' in the 'Many types of components to customize' section 
+Given the Framer site is loaded 
+And I scroll to the 'Many types of components to customize' section
+And I see the 'Learn More' button
+Then  I see the 'Learn More' button's color as 'rgba (0,0,0, 0)'
+
+11. Does display 'Download' button in the 'Multiple pages with unique content' section 
+Given the Framer site is loaded 
+And I scroll to the 'Multiple pages with unique content' section 
+Then I see the 'Download' button
+
+12. Does display a change in the 'Sign up' button's border color from 'rgba (29,94,237,1)' to 'rgba (255,255,255,1)' when hovering the button over
+Given the Framer site is loaded 
+And I see the 'Sign up' button
+When I hover over the 'Sign up' button
+Then I see the button's border color to change from 'rgba (29,94,237,1)' to 'rgba (255,255,255,1)'
+
+13. Does display cursor when clicking in the e-mail field in the 'Subscribe to Our Newsletter' section
+Given the Framer site is loaded 
+And I scroll to the bottom of the page
+And I see the 'Subscribe to Our Newsletter' section
+When I click in the e-mail text field in the 'Subscribe to Our Newsletter' section
+Then I see the cursor is displayed in the e-mail field
+
+14. Does display a change in the border's color of the e-mail field in the 'Subscribe to Our Newsletter' section
+Given the Framer site is loaded 
+And I scroll to the bottom of the page
+And I see the 'Subscribe to Our Newsletter' section
+And I don't enter any data in the e-mail field 
+When I click the 'Sign Up' button in the 'Subscribe to Our Newsletter' section
+Then I see the border's color of the e-mail field in the 'Subscribe to Our Newsletter' section becoming red
+
+15. Does display a change in the borders' color of the e-mail & password fields in the 'Sign Up' window.
+Given the Framer site is loaded 
+And I click the 'Sign up' button on top of the home page
+And I don't fill in the e-mail & password fields in the displayed 'Sign Up' window
+When I click the 'Sign Up' button in the displayed 'Sign Up' window
+Then I see the borders' color of the e-mail & password fields in the 'Sign Up' window are changed to red
+
+16. Does contain an animation when hovering over the 'Get the App' button
+Given the Framer site is loaded 
+And I see the 'Get the App' button
+When I hover over the 'Get the App' button
+Then I see an animation of the phone's icon tilting to the right
+
+17. Does display the pricing plans vertically in the 'Pricing' page on mobile
+Given the Framer site is loaded 
+When I click on 'Pricing' button
+And I see the Pricing page
+Then I see the pricing plans displayed vertically
+
+18. Does redirect to Framer's website when clicking on the 'Made in Framer' button
+Given the Framer site is loaded 
+And I see the 'Made in Framer' button
+When I click on the 'Made in Framer' button
+Then I see new Framer's website is displayed/open
